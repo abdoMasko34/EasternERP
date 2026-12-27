@@ -1,0 +1,131 @@
+{
+  "add": "add",
+  "item": "item",
+  "this": "this",
+  "no_data": "No Data Exist",
+  "notification": {
+    "added": "added successfully"
+  },
+  "lang": {
+    "lang": "lang",
+    "ar": "arabic",
+    "en": "english"
+  },
+  "actions": {
+    "add": "add",
+    "delete": "delete",
+    "edit": "edit",
+    "view": "view",
+    "close": "close",
+    "back": "back",
+    "submit": "submit",
+    "print": "print",
+    "search": "search",
+    "delete_confirm": "Are you sure of Deleting",
+    "show_more": "Show More"
+  },
+
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "tasks": "Tasks",
+    "invoices": "Invoices",
+    "sales": "Sales",
+    "accounts": "Accounts",
+    "purchases": "purchases",
+    "debts": "debts",
+    "warehouses": "warehouses",
+    "balance": "balance",
+    "items": "items"
+  },
+  "table": {
+    "itemType": "Item Type",
+    "amount": "Amount",
+    "price": "Price",
+    "note": "Note",
+    "date": "Date",
+    "createdAt": "date",
+    "actions": "Actions",
+    "totalPrice": "Total price",
+    "paymentType": "payment type",
+    "expenses": "expenses",
+    "client": "client",
+    "clientId": "client",
+    "pagination": {
+      "pages": "pages",
+      "total": "total",
+      "rows_per_page": "Rows PerPage"
+    }
+  },
+  "invoice": {
+    "add_invoice": "Add a New Invoice",
+    "invoice": "invoice",
+    "invoice_header_one": "Eastern Company",
+    "invoice_header_two": "for trading grain and Animal Feed",
+    "owner": "mahmoud isso",
+    "work_place": "derbsiya - serkanya road"
+  },
+  "accounts": {
+    "name": "name",
+    "phoneNumber": "phone number",
+    "account": "account",
+    "add_new": "Add New Account",
+    "payments": "payments",
+    "recived": "recived",
+    "handedBy": "handed by",
+    "handedTo": "handed To",
+    "date": "date",
+    "paymentAmount": "payment amount",
+    "add_payment": "add payment",
+    "add_receivement": "add receivement",
+    "createdAt": "date",
+    "note": "note",
+    "all": "all",
+    "oldClient": "old Client",
+    "newClient": "new Client",
+    "from_accounts_table": "from accounts table",
+    "expensesAmount": "expenses amount",
+    "expensesNote": "expenses note"
+  },
+
+  "purchases": {
+    "add_new": "Add New Purchase",
+    "purchase": "purchase"
+  },
+  "paymentType": {
+    "cash": "cash",
+    "debt": "debt"
+  },
+  "balance": {
+    "payment": "payment",
+    "revenue": "revenue",
+    "balance": "balance",
+    "totalBalance": "total balance",
+    "totalDebts": "total debts",
+    "totalRevenues": "total revenues",
+    "totalPayments": "total payments",
+    "totalExpenses": "total expenses",
+    "amount": "amount",
+    "balanceType": "Balance Type",
+    "reason": "Reason",
+    "date": "Date",
+    "givenTo": "Give To",
+    "receivedFrom": "Recived From",
+    "balanceTypeOptions": {
+      "recived": "Recived",
+      "payments": "Payments",
+      "debts": "Debts",
+      "expenses": "Expenses"
+    }
+  },
+  "statistics": {
+    "title": "statistics"
+  },
+  "warehouse": {
+    "name": "store name",
+    "storingAmount": "storing Amount"
+  },
+  "searchBy": {
+    "itemType": "Item Type",
+    "price": "Price"
+  }
+}

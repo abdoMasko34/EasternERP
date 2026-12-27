@@ -1,0 +1,129 @@
+{
+  "add": "اضف",
+  "item": "عنصر",
+  "this": "هذا",
+  "no_data": "لا يوجد بيانات",
+  "notification": {
+    "added": "تم الاضافة بنجاح"
+  },
+  "lang": {
+    "lang": "اللغة",
+    "ar": "عربي",
+    "en": "انكليزي"
+  },
+  "actions": {
+    "add": "اضف",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "view": "عرض",
+    "close": "اغلق",
+    "back": "رجوع",
+    "search": "بحث",
+    "submit": "ارسل",
+    "print": "طباعة",
+    "delete_confirm": "هل انت متأكد من حذف",
+    "show_more": "عرض المزيد"
+  },
+  "sidebar": {
+    "dashboard": "الصفحة الرئيسية",
+    "tasks": "المهام",
+    "invoices": "الفواتير",
+    "sales": "المبيعات",
+    "accounts": "الحسابات",
+    "purchases": "المشتريات",
+    "debts": "الديون",
+    "warehouses": "المخازن",
+    "balance": "الرصيد",
+    "items": "مواد"
+  },
+  "table": {
+    "itemType": "نوع المادة",
+    "amount": "الوزن",
+    "price": "السعر",
+    "note": "ملاحظة",
+    "date": "التاريخ",
+    "totalPrice": "المبلغ الكامل",
+    "actions": "تعديلات",
+    "createdAt": "التاريخ",
+    "paymentType": "نوع الدفع",
+    "expenses": "المصاريف",
+    "client": "العميل",
+    "clientId": "العميل",
+    "pagination": {
+      "pages": "الصفحات",
+      "total": "المجموع",
+      "rows_per_page": "العدد في كل صفحة"
+    }
+  },
+  "invoice": {
+    "add_invoice": "اضف فاتورة جديدة",
+    "invoice": "الفاتورة",
+    "invoice_header_one": "شركة الشرقية",
+    "invoice_header_two": "لتجارة الحبوب و الاعلاف",
+    "owner": "محمود عيسو",
+    "work_place": "درباسية - طريق سري كاني"
+  },
+  "accounts": {
+    "name": "الاسم",
+    "account": "الحساب",
+    "add_new": "اضف حساب جديد",
+    "phoneNumber": "رقم الهاتف",
+    "payments": "المدفوع",
+    "recived": "المقبوض",
+    "handedBy": "مستلم بيد",
+    "handedTo": "تسليم الي",
+    "date": "التاريخ",
+    "paymentAmount": "المبلغ",
+    "add_payment": "دفع",
+    "add_revenue": "استلام",
+    "createdAt": "التاريخ",
+    "note": "ملاحظة",
+    "all": "الكل",
+    "oldClient": "عميل قديم",
+    "newClient": "عميل جديد",
+    "from_accounts_table": "من جدول العملاء",
+    "expensesAmount": "مبلغ النفقات",
+    "expensesNote": "سبب النفقات"
+  },
+  "purchases": {
+    "add_new": "اضف شراء جديد",
+    "purchase": "شراء"
+  },
+  "paymentType": {
+    "cash": "نقدي",
+    "debt": "دين"
+  },
+  "balance": {
+    "balance": "الرصيد",
+    "payment": "دفع",
+    "revenue": "استراد",
+    "totalBalance": "الرصيد الكلي",
+    "totalDebts": "إجمالي الديون",
+    "totalRevenues": "إجمالي المقبوض",
+    "totalPayments": "إجمالي المدفوع",
+    "totalExpenses": "إجمالي المصروفات",
+    "amount": "المبلغ",
+    "balanceType": "نوع الرصيد",
+    "reason": "السبب",
+    "date": "التاريخ",
+    "givenTo": "تسليم إلى",
+    "receivedFrom": "استلام من",
+    "balanceTypeOptions": {
+      "recived": "مستلم",
+      "payments": "مدفوع",
+      "debts": "دين",
+      "expenses": "مصروف"
+    }
+  },
+  "statistics": {
+    "title": "الاحصائيات"
+  },
+  "warehouse": {
+    "name": "اسم المخزن",
+    "storingAmount": "الكمية المخزنة"
+  },
+  "searchBy": {
+    "itemType": "نوع المادة",
+    "price": "السعر"
+  }
+}
